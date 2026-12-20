@@ -25,6 +25,7 @@ I’m looking for **internships and PhD positions** in these areas and would lov
 
 <ul class="news-list">
   <li><span class="news-date">12.2026</span><span><a href="https://arxiv.org/abs/2610.08967"><em>Socio-Foundation</em></a> was accepted to <em>ICLR 2027</em>.</span></li>
+  <li><span class="news-date">10.2026</span><span>I received the <em>National Scholarship</em> (top 1%).</span></li>
   <li><span class="news-date">10.2026</span><span>Keynote talk: <em>Personalized Foundation Model for Social Simulation</em> at the <a href="https://sites.google.com/view/social-sims-with-llms"><em>Social Simulation with LLMs: Fidelity in Applications Workshop</em></a>, <em>COLM 2026</em>.</span></li>
   <li><span class="news-date">10.2026</span><span>Our work <a href="https://arxiv.org/abs/2610.08967"><em>Socio-Foundation: A Model for Generalizable Individual Behavior Simulation via Hierarchical Capability Distillation</em></a> was released as a preprint.</span></li>
   <li><span class="news-date">08.2026</span><span><em>CURP</em> and <em>PersonaDual</em> were accepted to the main conference of <em>EMNLP 2026</em>, and <em>Beyond Isolated Behaviors</em> was accepted to <em>Findings of EMNLP 2026</em>.</span></li>
