@@ -13,6 +13,8 @@ Greetings! I am **Liang Wang**, currently a graduate student at [Fudan Universit
 
 My research centers on Large Language Models, with a particular interest in personalization, user modeling, and post-training. You can find my complete publication record on [Google Scholar](https://scholar.google.com/citations?user=K9KoJt8AAAAJ&hl=en).
 
+I’m looking for **internships and PhD positions** in these areas and would love to [hear from you](mailto:liangwang25@m.fudan.edu.cn).
+
 ## Research Interests
 
 - 🤖 **Personalized Large Language Models** — adapting model behavior to individual users while preserving quality and reliability.
@@ -75,7 +77,7 @@ For the latest citation information, please visit my [Google Scholar profile](ht
   <article class="experience-item">
     <h3>Shanghai Innovation Institute “Seed Plan”</h3>
     <p>LLM Post-training Algorithm Intern</p>
-    <p class="experience-date">Nov 2026 – May 2027 (estimated)</p>
+    <p class="experience-date">Nov 2026 – Mar 2027 (estimated)</p>
   </article>
 
   <article class="experience-item">
